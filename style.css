@@ -1,0 +1,31 @@
+body {
+  background: #ffe6f0;
+  text-align: center;
+  font-family: Arial;
+}
+
+.container {
+  margin-top: 100px;
+}
+
+button {
+  padding: 10px 20px;
+  background: hotpink;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* ❤️ floating hearts */
+.heart {
+  position: fixed;
+  color: red;
+  font-size: 20px;
+  animation: floatUp 3s linear;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-100vh); opacity: 0; }
+}
